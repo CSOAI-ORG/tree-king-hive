@@ -1,0 +1,17 @@
+# Tree King — Arboriculture & Forestry AI
+
+AI for arboriculture: tree health monitoring, forestry management, and automated pruning/cutting scheduling.
+
+## Cluster
+INDUSTRY
+
+## MCP Servers
+arbor-mcp.sov3.meok.ai, forestry-mcp.sov3.meok.ai, tree-health-mcp.sov3.meok.ai
+
+## Neighbour Hives
+muckaway.ai, landlaw.ai, planthire.ai, industrial-hire.ai, wcr-grab-hire.ai, haulage.ai
+
+---
+
+Part of the MEOK Empire — INDUSTRY cluster.
+Keystone: https://meok.ai/

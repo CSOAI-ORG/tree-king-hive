@@ -1,0 +1,35 @@
+{
+  "name": "tree-king.ai",
+  "title": "Tree King — Arboriculture & Forestry AI",
+  "description": "AI for arboriculture: tree health monitoring, forestry management, and automated pruning/cutting scheduling.",
+  "cluster": "INDUSTRY",
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "url": "https://tree-king.ai/",
+  "agent": {
+    "protocol": "model-context-protocol",
+    "version": "1.0",
+    "mcp_endpoint": "https://mcp.tree-king.ai/v1",
+    "capabilities": ["reasoning", "tool_use", "context_management", "multi_agent_coordination"],
+    "authentication": {
+      "scheme": "oauth2",
+      "token_url": "https://auth.sov3.meok.ai/oauth/token",
+      "authorization_url": "https://auth.sov3.meok.ai/oauth/authorize",
+      "scopes": ["agent:read", "agent:write", "mcp:invoke"]
+    },
+    "identity": {
+      "did": "did:meok:tree-king.ai",
+      "verification_method": "did:meok:tree-king.ai#keys-1"
+    }
+  },
+  "parentOrganization": {
+    "@type": "Organization",
+    "name": "MEOK Empire",
+    "url": "https://meok.ai/"
+  },
+  "clusterOf": {
+    "@type": "Organization",
+    "name": "INDUSTRY",
+    "url": "https://tree-king.ai/"
+  }
+}

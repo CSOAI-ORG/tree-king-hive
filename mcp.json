@@ -1,0 +1,14 @@
+{
+  "name": "tree-king.ai",
+  "title": "Tree King — Arboriculture & Forestry AI",
+  "description": "AI for arboriculture: tree health monitoring, forestry management, and automated pruning/cutting scheduling.",
+  "cluster": "INDUSTRY",
+  "servers": [
+        { "id": "arbor-mcp.sov3.meok.ai", "url": "https://arbor-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" },
+    { "id": "forestry-mcp.sov3.meok.ai", "url": "https://forestry-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" },
+    { "id": "tree-health-mcp.sov3.meok.ai", "url": "https://tree-health-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" }
+  ],
+  "registrar": "https://mcp-registry.sov3.meok.ai/register",
+  "protocol": "https://openMCP.ai/protocol",
+  "$schema": "https://openMCP.ai/schemas/mcp-server-list.json"
+}
